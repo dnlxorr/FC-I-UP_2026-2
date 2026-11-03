@@ -13,6 +13,7 @@ g = 9.81  # Aceleración de la gravedad (m/s^2)
 t_final = 40.0  # Tiempo de evaluación (s)
 
 
+
 def velocidad(t):
     """Función de velocidad v(t) del cohete."""
     return u * np.log(m0 / (m0 - q * t)) - g * t
