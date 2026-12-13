@@ -6,11 +6,12 @@ import matplotlib.pyplot as plt
 from scipy.integrate import quad
 
 # --- PARÁMETROS FÍSICOS DEL COHETE ---
-u = 2000.0
-m0 = 150000.0
-q = 2500.0
-g = 9.81
-t_final = 40.0
+u = 2000.0  # Velocidad de escape de gases (m/s)
+m0 = 150000.0  # Masa inicial del cohete (kg)
+q = 2500.0  # Tasa de consumo de combustible (kg/s)
+g = 9.81  # Aceleración de la gravedad (m/s^2)
+t_final = 40.0  # Tiempo de evaluación (s)
+
 
 
 def velocidad(t):
